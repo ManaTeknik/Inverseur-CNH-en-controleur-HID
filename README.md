@@ -6,10 +6,13 @@ L'objectif de ce projet est de détourner un inverseur de transmission d'origine
 
 La manette utilisée est une pièce d'origine portant les références suivantes :
 
-Modèle : New Holland AutoCommand
-Référence : 151SLB44A4A1015
-Référence complémentaire : 48111822
-Marquage : 04/19
+Marque : Elobau
+Revendeur : CNH
+Art.-Nr. : 151SLB44A4A1015
+S/N : 3320221|22
+P/N : 48111822
+Fabrication : 04/19
+
 Le projet consiste à effectuer le reverse engineering de cette manette afin de comprendre le fonctionnement de ses capteurs, d'identifier les différentes positions et de reproduire leur fonctionnement à l'aide d'un Arduino Leonardo.
 
 L'objectif final est de pouvoir utiliser cette véritable commande de transmission agricole dans des jeux comme Farming Simulator, sans avoir besoin du tracteur d'origine.
@@ -25,18 +28,20 @@ Permettre une utilisation dans Farming Simulator et d'autres applications PC.
 🔧 Matériel utilisé
 
 Composant	Fonction
-Inverseur New Holland AutoCommand	Manette d'origine
-Arduino Leonardo	Interface USB HID
-5 capteurs analogiques	Détection des positions
-Résistances 10 kΩ	Adaptation électrique
-Câblage électrique	Connexion des capteurs
-Support conçu en CAO	Fixation sur un bureau
+Inverseur CNH
+Arduino Leonardo
+5*Résistances 10 kΩ
+PCB / Breakboard
+Support CAO
+
 🔌 Reverse engineering et câblage
 Une phase de reverse engineering a été nécessaire pour comprendre le fonctionnement de l'inverseur.
 
 Les différentes positions sont détectées grâce à cinq entrées analogiques de l'Arduino Leonardo.
 
 Affectation des broches
+
+Tout d'abord il a fallu analyser le système qui est coulé dans de la résine noir. après quelques analyse
 
 Entrée	Fonction
 A0	Reculer 1
